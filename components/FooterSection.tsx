@@ -6,9 +6,8 @@ import { Github, Linkedin, Mail, Phone, Facebook } from "lucide-react";
 export default function Footer() {
   return (
     <footer className="max-w-8xl w-full px-0 md:px-20 border-t bg-gray-800 dark:bg-gray-800">
-      <div className="w-full mx-auto px-4 md:px-0 py-12 grid gap-8 md:grid-cols-3">
+      <div className="max-w-6xl w-full mx-auto px-4 md:px-0 py-12 grid gap-8 md:grid-cols-3">
         
-        {/* BRAND */}
         <div>
           <h3 className="text-xl font-bold">Hejidev</h3>
           <p className="text-sm text-muted-foreground mt-2 max-w-xs">
@@ -17,7 +16,6 @@ export default function Footer() {
           </p>
         </div>
 
-        {/* QUICK LINKS */}
         <div>
           <h4 className="font-semibold mb-3">Quick Links</h4>
           <ul className="space-y-2 text-sm">
@@ -28,7 +26,6 @@ export default function Footer() {
           </ul>
         </div>
 
-        {/* CONTACT & SOCIAL */}
         <div>
           <h4 className="font-semibold mb-3">Connect</h4>
           <div className="flex flex-col gap-3 text-sm">

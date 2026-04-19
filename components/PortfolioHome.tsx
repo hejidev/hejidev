@@ -78,7 +78,6 @@ export default function PortfolioHome() {
                         <h3 className="text-xs md:text-sm font-semibold">{project.title}</h3>
                         <p className="text-gray-800 dark:text-gray-200 text-[13px]">{project.description}</p>
 
-                        {/* Technologies */}
                         {project.technologies && project.technologies.length > 0 && (
                           <div className="flex flex-wrap gap-1 pt-1">
                             {project.technologies.map((tech, i) => (
@@ -102,7 +101,7 @@ export default function PortfolioHome() {
                           </Button>
                         )}
                         {project.live_url && (
-                          <Button asChild className="bg-gray-200 text-black/80">
+                          <Button asChild variant="secondary" className="bg-gray-200 text-black/80">
                             <Link href={project.live_url} target="_blank" className="text-xs">
                               Live Demo
                             </Link>

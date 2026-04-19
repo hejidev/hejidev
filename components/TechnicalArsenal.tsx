@@ -25,6 +25,9 @@ import {
   SiNodedotjs,
   SiAmazonwebservices,
   SiVscodium,
+  SiRender,
+  SiMysql,
+  SiShadcnui,
 } from "react-icons/si";
 
 type Skill = {
@@ -46,6 +49,7 @@ const categories: { title: string; color: string; skills: Skill[] }[] = [
       { name: "React", icon: SiReact, level: 92, experience: "2+ years" },
       { name: "Next.js", icon: SiNextdotjs, level: 90, experience: "1+ years" },
       { name: "Tailwind CSS", icon: SiTailwindcss, level: 95, experience: "1+ years" },
+      { name: "Shadcnui", icon: SiShadcnui, level: 95, experience: "1+ years" },
       { name: "Framer Motion", icon: SiFramer, level: 85, experience: "2+ years" },
     ],
   },
@@ -53,13 +57,15 @@ const categories: { title: string; color: string; skills: Skill[] }[] = [
     title: "Backend, Database & Cloud",
     color: "from-blue-500 to-cyan-500",
     skills: [
-      { name: "Node.js", icon: SiNodedotjs, level: 55 },
-      { name: "MongoDB", icon: SiMongodb, level: 82 },
-      { name: "Supabase", icon: SiSupabase, level: 68 },
-      { name: "Firebase", icon: SiFirebase, level: 80 },
-      { name: "Vercel", icon: SiVercel, level: 90 },
-      { name: "AWS", icon: SiAmazonwebservices, level: 70 },
-      { name: "Cloudinary", icon: SiCloudinary, level: 85 },
+      { name: "Node.js", icon: SiNodedotjs, level: 78, experience: "1+ years" },
+      { name: "MongoDB", icon: SiMongodb, level: 89, experience: "2+ years" },
+      { name: "Supabase", icon: SiSupabase, level: 78, experience: "1+ years" },
+      { name: "Firebase", icon: SiFirebase, level: 80, experience: "2+ years" },
+      { name: "MySQL", icon: SiMysql, level: 80, experience: "1 year" },
+      { name: "Vercel", icon: SiVercel, level: 90, experience: "3+ years" },
+      { name: "Render", icon: SiRender, level: 70, experience: "1 year" },
+      { name: "AWS", icon: SiAmazonwebservices, level: 70, experience: "Months" },
+      { name: "Cloudinary", icon: SiCloudinary, level: 89, experience: "3+ years" },
     ],
   },
   {

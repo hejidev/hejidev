@@ -42,7 +42,7 @@ export default function HeroSection({ imageUrl }: HeroSectionProps) {
   const name = "HejiDev".split(""); // Split name into letters
 
   return (
-    <section className="relative w-full max-w-8xl mx-auto px-4 md:px-16 py-10 md:py-20 overflow-hidden bg-gray-200 dark:bg-gray-900 shadow-lg">
+    <section className="relative w-full max-w-8xl mx-auto px-4 md:px-16 py-10 md:py-20 overflow-hidden bg-gray-150 dark:bg-gray-900 shadow-lg">
       {/* Background gradient */}
       <div className="absolute inset-0 -z-20 bg-linear-to-br from-purple-50 to-purple-200 dark:from-gray-900 dark:to-gray-800"></div>
 
@@ -68,7 +68,7 @@ export default function HeroSection({ imageUrl }: HeroSectionProps) {
       })}
 
       {/* Hero content */}
-      <div className="max-w-8xl relative z-10 flex flex-col-reverse md:flex-row items-center justify-between mx-auto gap-10 md:gap-16">
+      <div className="max-w-6xl relative z-10 flex flex-col-reverse md:flex-row items-center justify-between mx-auto gap-10 md:gap-16">
         {/* Text */}
         <div className="flex-1 space-y-4 text-center md:text-left">
           <motion.h1
