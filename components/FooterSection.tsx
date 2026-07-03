@@ -3,55 +3,104 @@
 import Link from "next/link";
 import { Github, Linkedin, Mail, Phone, Facebook } from "lucide-react";
 
+const PHONE = "+234 813 069 3571";
+const EMAIL = "hejidev19@gmail.com";
+
 export default function Footer() {
   return (
-    <footer className="max-w-8xl w-full px-0 md:px-20 border-t bg-gray-800 dark:bg-gray-800">
-      <div className="max-w-6xl w-full mx-auto px-4 md:px-0 py-12 grid gap-8 md:grid-cols-3">
-        
+    <footer className="w-full border-t border-border bg-background">
+      <div className="mx-auto grid max-w-6xl gap-8 px-4 py-12 md:grid-cols-3 md:px-8">
         <div>
-          <h3 className="text-xl font-bold">Hejidev</h3>
-          <p className="text-sm text-muted-foreground mt-2 max-w-xs">
-            Frontend & Full-Stack Developer focused on building clean,
-            scalable, and user-friendly applications.
+          <h3 className="font-display text-xl font-semibold">
+            Heji<span className="text-primary">Dev</span>
+          </h3>
+          <p className="mt-2 max-w-xs text-sm leading-relaxed text-muted-foreground">
+            Full-Stack Developer focused on building clean, scalable, and
+            user-friendly applications.
           </p>
         </div>
 
         <div>
-          <h4 className="font-semibold mb-3">Quick Links</h4>
+          <h4 className="mb-3 text-sm font-semibold uppercase tracking-wider">
+            Quick Links
+          </h4>
           <ul className="space-y-2 text-sm">
-            <li><Link href="/" className="hover:underline">Home</Link></li>
-            <li><Link href="/projects" className="hover:underline">Projects</Link></li>
-            <li><Link href="#about" className="hover:underline">About</Link></li>
-            <li><Link href="#contact" className="hover:underline">Contact</Link></li>
+            <li>
+              <Link href="/" className="text-muted-foreground transition-colors hover:text-primary">
+                Home
+              </Link>
+            </li>
+            <li>
+              <Link href="#projects" className="text-muted-foreground transition-colors hover:text-primary">
+                Projects
+              </Link>
+            </li>
+            <li>
+              <Link href="#about" className="text-muted-foreground transition-colors hover:text-primary">
+                About
+              </Link>
+            </li>
+            <li>
+              <Link href="#contact" className="text-muted-foreground transition-colors hover:text-primary">
+                Contact
+              </Link>
+            </li>
           </ul>
         </div>
 
         <div>
-          <h4 className="font-semibold mb-3">Connect</h4>
+          <h4 className="mb-3 text-sm font-semibold uppercase tracking-wider">
+            Connect
+          </h4>
           <div className="flex flex-col gap-3 text-sm">
-            <Link href="mailto:hejidev19@gmail.com" className="flex items-center gap-2 hover:text-primary">
-              <Mail className="w-4 h-4" /> hejidev19@gmail.com
+            <Link
+              href={`mailto:${EMAIL}`}
+              className="flex items-center gap-2 text-muted-foreground transition-colors hover:text-primary"
+            >
+              <Mail className="h-4 w-4" />
+              {EMAIL}
             </Link>
-            <Link href="tel:+2348130693571" className="flex items-center gap-2 hover:text-primary">
-              <Phone className="w-4 h-4" /> +234 813 069 3571
+            <Link
+              href={`tel:${PHONE.replace(/\s/g, "")}`}
+              className="flex items-center gap-2 text-muted-foreground transition-colors hover:text-primary"
+            >
+              <Phone className="h-4 w-4" />
+              {PHONE}
             </Link>
-            <div className="flex gap-4 mt-2">
-              <Link href="https://github.com/lhurdb19" target="_blank">
-                <Github className="w-4 h-4 hover:text-primary" />
+            <div className="mt-2 flex gap-4">
+              <Link
+                href="https://github.com/lhurdb19"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-muted-foreground transition-colors hover:text-primary"
+              >
+                <Github className="h-4 w-4" />
               </Link>
-              <Link href="https://linkedin.com/in/hejidev" target="_blank">
-                <Linkedin className="w-4 h-4 hover:text-black/90" />
+              <Link
+                href="https://linkedin.com/in/hejidev"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-muted-foreground transition-colors hover:text-primary"
+              >
+                <Linkedin className="h-4 w-4" />
               </Link>
-              <Link href="https://facebook.com/haryomidey15" target="_blank">
-                <Facebook className="w-4 h-4 hover:text-blue-500" />
+              <Link
+                href="https://facebook.com/haryomidey15"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-muted-foreground transition-colors hover:text-primary"
+              >
+                <Facebook className="h-4 w-4" />
               </Link>
             </div>
           </div>
         </div>
       </div>
 
-      <div className="text-center text-xs text-muted-foreground py-4 border-t">
-        © {new Date().getFullYear()} <span className="text-purple-300 dark:text-purple-400 font-bold">HejiDev</span>. All rights reserved.
+      <div className="border-t border-border py-4 text-center text-xs text-muted-foreground">
+        © {new Date().getFullYear()}{" "}
+        <span className="font-semibold text-primary">HejiDev</span>. All rights
+        reserved.
       </div>
     </footer>
   );

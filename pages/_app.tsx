@@ -1,22 +1,20 @@
 // pages/_app.tsx
 import AdminShortcut from "@/components/admin/AdminShortcut";
-import { ThemeToggle } from "@/components/ThemeToggle";
+import { ThemeProvider } from "@/components/theme-provider";
+import { inter, outfit } from "@/lib/fonts";
 import "@/styles/globals.css";
 import type { AppProps } from "next/app";
 import { Toaster } from "sonner";
+import { cn } from "@/lib/utils";
 
 export default function App({ Component, pageProps }: AppProps) {
   return (
-    <>
-      <AdminShortcut /> {/* Hidden admin login shortcut */}
-      
-      {/* FIXED THEME TOGGLE */}
-      <div className="fixed top-4 right-4 z-50">
-        <ThemeToggle />
+    <ThemeProvider>
+      <div className={cn(inter.variable, outfit.variable, "font-sans")}>
+        <AdminShortcut />
+        <Component {...pageProps} />
+        <Toaster position="top-right" richColors />
       </div>
-
-      <Component {...pageProps} />
-      <Toaster position="top-right" richColors />
-    </>
+    </ThemeProvider>
   );
 }

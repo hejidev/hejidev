@@ -1,8 +1,6 @@
 "use client";
 
-import { FaCalendarAlt, FaMapMarkerAlt, FaTrophy } from "react-icons/fa";
-import { SiReact, SiNextdotjs, SiTypescript, SiTailwindcss, SiNodedotjs, SiExpress, SiMongodb, SiCloudinary, SiJavascript } from "react-icons/si";
-import { Wallet } from "lucide-react";
+import { FaCalendarAlt, FaMapMarkerAlt } from "react-icons/fa";
 import { motion } from "framer-motion";
 
 interface Experience {
@@ -10,144 +8,132 @@ interface Experience {
   company: string;
   date: string;
   location: string;
-  description: string;
   achievements: string[];
-  tech: any[];
 }
 
 const experiences: Experience[] = [
-  // ... include all your experience objects here as in your snippet
   {
     role: "Intern – Frontend Developer",
     company: "Smart Trans Express",
     date: "Jun 2024 – Present",
     location: "Osogbo, Nigeria",
-    description: "Contributed to building the frontend of Smart Trans Express applications using React, JavaScript, and module.css. Implemented responsive layouts, reusable components, and interactive features to enhance user experience. Collaborated with the design and backend teams to ensure smooth integration and delivered high-quality code following best practices.",
     achievements: [
-      "Developed multiple reusable UI components improving frontend efficiency",
+      "Developed reusable UI components improving frontend efficiency",
       "Optimized application performance for faster load times",
-      "Collaborated successfully with backend to integrate APIs"
+      "Collaborated with backend team to integrate APIs seamlessly",
     ],
-    tech: [SiReact, SiJavascript],
   },
   {
     role: "Full Stack Developer",
-    company: "Shopease E-commerce Project",
+    company: "Shopease E-commerce",
     date: "2025",
     location: "Remote",
-    description: "Designed and developed a full-featured e-commerce platform called Shopease using Next.js, TypeScript, TailwindCSS, Shadcn, Nodemailer, NextAuth, Cloudinary, MongoDB, and Paystack. Implemented user authentication, secure payment gateways, image optimization, and a responsive UI. Worked on both frontend and backend, ensuring scalable and maintainable code.",
     achievements: [
-      "Implemented secure payment gateway with Paystack",
-      "Integrated NextAuth for seamless authentication",
-      "Optimized media assets using Cloudinary for faster load times"
+      "Built full-featured e-commerce platform with Paystack payments",
+      "Integrated NextAuth for secure authentication",
+      "Optimized media assets with Cloudinary for faster load times",
     ],
-    tech: [SiNextdotjs, SiTypescript, SiTailwindcss, SiNodedotjs, SiExpress, SiMongodb, SiCloudinary, Wallet],
   },
   {
     role: "Full Stack Developer",
     company: "Mayor Homeland Property",
     date: "2025",
     location: "Remote",
-    description: "Developed a property management system for Mayor Homeland Property using Next.js, TypeScript, TailwindCSS, Shadcn, Nodemailer, NextAuth, Cloudinary, and MongoDB. Built features including property listings, secure authentication, image uploads, and client-side interactivity. Ensured high performance and maintainable code with a focus on user experience.",
     achievements: [
-      "Delivered a fully functional property management system",
-      "Implemented secure authentication and optimized image handling",
-      "Enhanced frontend UI for responsive client-side experience"
+      "Delivered property management system with listings and auth",
+      "Implemented secure image uploads and client-side interactivity",
+      "Built responsive UI focused on user experience",
     ],
-    tech: [SiNextdotjs, SiTypescript, SiTailwindcss, SiNodedotjs, SiExpress, SiMongodb, SiCloudinary],
   },
   {
-    role: "Full Stack Developer – Music App",
-    company: "Plugify",
+    role: "Full Stack Developer",
+    company: "Plugify Music App",
     date: "2024",
     location: "Remote",
-    description: "Built a music streaming platform with playlists, search functionality, and user interactions using Next.js, TypeScript, TailwindCSS, Node.js, and MongoDB. Integrated backend APIs and optimized database queries. Focused on creating a seamless, responsive user experience with modern UI components.",
     achievements: [
-      "Implemented advanced search and playlist functionality",
+      "Implemented search and playlist functionality",
       "Optimized backend queries for faster performance",
-      "Created responsive UI improving user engagement"
+      "Created responsive UI improving user engagement",
     ],
-    tech: [SiNextdotjs, SiTypescript, SiTailwindcss, SiNodedotjs, SiMongodb],
   },
   {
-    role: "Full Stack Developer – Streaming Platform",
-    company: "NitroFlix",
+    role: "Full Stack Developer",
+    company: "NitroFlix Streaming",
     date: "2025",
     location: "Remote",
-    description: "Developed NitroFlix, a film streaming platform with authentication, subscription management, and content display using Next.js, TypeScript, TailwindCSS, Node.js, and MongoDB. Integrated secure payment processing, responsive layouts, and cloud storage. Ensured cross-platform compatibility and maintainable architecture for future scalability.",
     achievements: [
-      "Built full streaming platform from scratch",
-      "Integrated authentication and subscription management",
-      "Optimized content delivery for performance across devices"
+      "Built streaming platform with auth and subscription management",
+      "Integrated secure payment processing",
+      "Optimized content delivery across devices",
     ],
-    tech: [SiNextdotjs, SiTypescript, SiTailwindcss, SiNodedotjs, SiMongodb],
   },
 ];
 
 export default function ProfessionalJourney() {
   return (
-    <section className="w-full max-w-7xl mx-auto px-4 sm:px-6 md:px-16 py-12 sm:py-16 overflow-hidden">
-      <h2 className="text-3xl sm:text-4xl font-bold text-purple-600 dark:text-purple-400 mb-4 text-center">
-        Professional Journey
-      </h2>
-      <p className="text-center text-gray-700 dark:text-gray-300 mb-8 sm:mb-12 text-sm sm:text-base">
-        Building innovative solutions while mastering modern web technologies.
-      </p>
+    <section id="experience" className="w-full py-24 md:py-32">
+      <div className="mx-auto max-w-6xl px-4 md:px-8">
+        <motion.div
+          initial={{ opacity: 0, y: 24 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6 }}
+          viewport={{ once: true }}
+          className="mb-16 text-center md:text-left"
+        >
+          <p className="mb-3 text-sm font-medium uppercase tracking-widest text-muted-foreground">
+            Experience
+          </p>
+          <h2 className="text-3xl font-semibold tracking-tight md:text-4xl">
+            Professional journey
+          </h2>
+          <p className="mt-4 max-w-2xl text-base text-muted-foreground">
+            Building innovative solutions while mastering modern web technologies.
+          </p>
+        </motion.div>
 
-      <div className="relative">
-        {/* Vertical timeline line */}
-        <div className="absolute left-5/5 transform -translate-x-1/2 h-full border-l-2 border-purple-600 dark:border-purple-400"></div>
+        <div className="relative ml-4 border-l border-border md:ml-6">
+          {experiences.map((exp, idx) => (
+            <motion.div
+              key={idx}
+              initial={{ opacity: 0, y: 24 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.5, delay: idx * 0.08 }}
+              viewport={{ once: true }}
+              className="relative mb-10 pl-8 last:mb-0 md:pl-10"
+            >
+              <div className="absolute -left-1.5 top-1.5 h-3 w-3 rounded-full border-2 border-background bg-primary md:-left-2 md:h-4 md:w-4" />
 
-        <div className="flex flex-col gap-8 sm:gap-12">
-          {experiences.map((exp, idx) => {
-            const isLeft = idx % 2 === 0;
-
-            return (
-              <motion.div
-                key={idx}
-                initial={{ opacity: 0, x: isLeft ? -50 : 50 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                transition={{ duration: 0.6 }}
-                viewport={{ once: true }}
-                className="relative w-full flex justify-between items-start"
-              >
-                {/* Experience Card */}
-                <div className={`w-full sm:w-5/5 z-10 ${isLeft ? "pr-4 sm:pr-8" : "pl-4 sm:pl-8"}`}>
-                  <div className="bg-white dark:bg-gray-900 p-4 sm:p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow duration-300 flex flex-col items-start text-left text-sm sm:text-base">
-                    <h3 className="text-lg sm:text-2xl font-semibold text-gray-900 dark:text-gray-100">{exp.role}</h3>
-                    <a href="#" className="text-purple-600 dark:text-purple-400 font-medium text-xs sm:text-sm">{exp.company}</a>
-                    <div className="flex flex-wrap items-center gap-2 sm:gap-4 text-gray-500 dark:text-gray-400 text-xs sm:text-sm mt-1">
-                      <span className="flex items-center gap-1 text-[11px]"><FaCalendarAlt /> {exp.date}</span>
-                      <span className="flex items-center gap-1 text-[11px]"><FaMapMarkerAlt /> {exp.location}</span>
-                    </div>
-                    <p className="text-gray-700 dark:text-gray-300 leading-5 md:leading-7 mt-2 text-sm">{exp.description}</p>
-
-                    <div className="mt-2">
-                      <div className="flex items-center gap-2 mb-1 font-bold text-gray-900 dark:text-gray-100 text-[13px]">
-                        <FaTrophy /> Key Achievements
-                      </div>
-                      <ul className="list-disc list-inside text-gray-700 dark:text-gray-300 text-[11px] sm:text-[12px]">
-                        {exp.achievements.map((ach, i) => (
-                          <li key={i}>{ach}</li>
-                        ))}
-                      </ul>
-                    </div>
-
-                    <div className="flex flex-wrap gap-2 mt-2 sm:mt-3">
-                      {exp.tech.map((Icon, i) => (
-                        <div key={i} className="bg-gray-100 dark:bg-gray-800 px-1 py-1 sm:px-2 rounded-full text-purple-600 dark:text-purple-400 flex items-center gap-1 sm:text-[10px]">
-                          <Icon className="w-4 h-4" /> {Icon.displayName || "Tech"}
-                        </div>
-                      ))}
-                    </div>
-                  </div>
+              <div className="rounded-xl border border-border bg-card p-6 transition-colors hover:border-primary/30">
+                <h3 className="text-lg font-semibold text-foreground md:text-xl">
+                  {exp.role}
+                </h3>
+                <p className="mt-1 text-sm font-medium text-primary">
+                  {exp.company}
+                </p>
+                <div className="mt-2 flex flex-wrap items-center gap-4 text-sm text-muted-foreground">
+                  <span className="flex items-center gap-1.5">
+                    <FaCalendarAlt className="h-3.5 w-3.5" />
+                    {exp.date}
+                  </span>
+                  <span className="flex items-center gap-1.5">
+                    <FaMapMarkerAlt className="h-3.5 w-3.5" />
+                    {exp.location}
+                  </span>
                 </div>
-
-                {/* Timeline circle */}
-                <div className="absolute left-5/5 transform -translate-x-1/2 mt-5 sm:mt-6 w-3 sm:w-5 h-3 sm:h-5 bg-purple-600 dark:bg-purple-400 rounded-full border-2 border-white dark:border-gray-900 z-20"></div>
-              </motion.div>
-            );
-          })}
+                <ul className="mt-4 space-y-2">
+                  {exp.achievements.map((ach, i) => (
+                    <li
+                      key={i}
+                      className="flex items-start gap-2 text-sm leading-relaxed text-muted-foreground md:text-base"
+                    >
+                      <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-primary" />
+                      {ach}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </motion.div>
+          ))}
         </div>
       </div>
     </section>
